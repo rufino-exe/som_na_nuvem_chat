@@ -1,0 +1,13 @@
+version: "3.1"
+
+rules:
+
+  - rule: Responder adeus sempre que usuario se despedir
+    steps:
+      - intent: adeus
+      - action: utter_adeus
+
+  - rule: Encaminhar para atendente sempre que solicitado
+    steps:
+      - intent: falar_atendente
+      - action: utter_encaminhar_atendente

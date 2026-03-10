@@ -1,0 +1,42 @@
+version: "3.1"
+
+stories:
+
+  - story: suporte acesso conta
+    steps:
+      - intent: saudar
+      - action: utter_saudar
+      - intent: problema_acesso
+      - action: action_fornecer_suporte
+
+  - story: suporte problema de plano
+    steps:
+      - intent: saudar
+      - action: utter_saudar
+      - intent: problema_plano
+      - action: action_fornecer_suporte
+
+  - story: suporte problema tecnico
+    steps:
+      - intent: saudar
+      - action: utter_saudar
+      - intent: problema_tecnico
+      - action: action_fornecer_suporte
+
+  - story: suporte com encerramento
+    steps:
+      - intent: saudar
+      - action: utter_saudar
+      - intent: problema_tecnico
+      - action: action_fornecer_suporte
+      - intent: adeus
+      - action: utter_adeus
+
+  - story: usuario nao tem mais duvidas
+    steps:
+      - intent: saudar
+      - action: utter_saudar
+      - intent: problema_acesso
+      - action: action_fornecer_suporte
+      - intent: negar
+      - action: utter_adeus

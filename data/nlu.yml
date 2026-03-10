@@ -1,0 +1,114 @@
+version: "3.1"
+
+nlu:
+  - intent: saudar
+    examples: |
+      - oi
+      - olá
+      - boa tarde
+      - bom dia
+      - boa noite
+      - oi tudo bem?
+      - olá, preciso de ajuda
+      - e aí
+      - hey
+      - salve
+
+  - intent: adeus
+    examples: |
+      - tchau
+      - até mais
+      - adeus
+      - obrigado, tchau
+      - até logo
+      - foi, valeu
+      - obrigado pela ajuda
+      - até
+      - encerrar atendimento
+
+  - intent: afirmar
+    examples: |
+      - sim
+      - isso
+      - correto
+      - com certeza
+      - claro
+      - pode ser
+      - exato
+      - isso mesmo
+      - quero sim
+
+  - intent: negar
+    examples: |
+      - nao
+      - não
+      - de jeito nenhum
+      - não quero
+      - negativo
+      - não preciso
+      - não obrigado
+      - não é isso
+
+  - intent: problema_acesso
+    examples: |
+      - não consigo acessar minha conta
+      - nao consigo acessar minha conta
+      - esqueci minha senha
+      - minha senha não funciona
+      - não consigo fazer login
+      - a conta foi bloqueada
+      - erro ao entrar na conta
+      - não lembro minha senha
+      - meu login não está funcionando
+      - account locked
+      - não aceita meu email
+      - não consigo logar
+      - não consigo entrar no aplicativo
+      - minha conta foi hackeada
+      - alguém acessou minha conta
+      - quero recuperar minha senha
+
+  - intent: problema_plano
+    examples: |
+      - quero mudar meu plano
+      - quero cancelar minha assinatura
+      - quero fazer upgrade do plano
+      - quero downgrade do plano
+      - quanto custa o plano premium?
+      - quais planos estão disponíveis?
+      - quero assinar o plano família
+      - como faço para cancelar?
+      - meu plano vai renovar quando?
+      - quero trocar para plano anual
+      - não quero mais pagar
+      - quero pausar minha assinatura
+
+  - intent: problema_tecnico
+    examples: |
+      - o aplicativo não funciona
+      - o app travou
+      - não consigo ouvir música
+      - o som está cortando
+      - a música não carrega
+      - app fecha sozinho
+      - erro no aplicativo
+      - o streaming está lento
+      - não toca nenhuma música
+      - app bugado
+      - não consigo baixar músicas offline
+      - a playlist não abre
+      - o aplicativo não abre
+      - som muito baixo
+      - música travando
+
+  - intent: falar_atendente
+    examples: |
+      - quero falar com um atendente
+      - preciso de um humano
+      - me transfere para um atendente
+      - quero suporte humano
+      - falar com pessoa real
+      - atendente por favor
+      - preciso de ajuda de uma pessoa
+      - chat com atendente
+      - suporte humano
